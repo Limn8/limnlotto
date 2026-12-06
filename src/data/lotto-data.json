@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T06:58:53.295Z",
-  "latestDrawNo": 1252,
+  "generatedAt": "2026-12-06T07:03:41.431Z",
+  "latestDrawNo": 1253,
   "draws": [
     {
       "drawNo": 1,
@@ -58843,6 +58843,53 @@
         "auto": 7,
         "semiAuto": 1,
         "manual": 8
+      },
+      "source": "backup-smok95"
+    },
+    {
+      "drawNo": 1253,
+      "date": "2026-12-05T00:00:00.000Z",
+      "numbers": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonusNo": 18,
+      "totalSalesAmount": 115131506000,
+      "divisions": [
+        {
+          "rank": 1,
+          "prize": 1681434985,
+          "winners": 16
+        },
+        {
+          "rank": 2,
+          "prize": 50380075,
+          "winners": 89
+        },
+        {
+          "rank": 3,
+          "prize": 1180265,
+          "winners": 3799
+        },
+        {
+          "rank": 4,
+          "prize": 50000,
+          "winners": 167446
+        },
+        {
+          "rank": 5,
+          "prize": 5000,
+          "winners": 2664568
+        }
+      ],
+      "winnersCombination": {
+        "auto": 9,
+        "semiAuto": 1,
+        "manual": 6
       },
       "source": "backup-smok95"
     }
