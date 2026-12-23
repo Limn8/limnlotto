@@ -556,7 +556,7 @@ export function LottoDashboard({
       <p className="pb-4 text-center text-sm text-stone-500">
         제작:
         <a
-          href="https://litt.ly/limn8"
+          href="https://limn8.kr"
           target="_blank"
           rel="noreferrer"
           className="ml-1 font-semibold text-stone-700 underline underline-offset-4"
